@@ -2,4 +2,4 @@ I made [engine](https://github.com/Riey/kime-engine-bench) benchmark (between li
 
 it's not perfect but both versions show kime is several times faster than others
 
-main reason is kime is really small project and only targeted `Korean` which has very simple mechanism
+main reason is kime is really small project and only targeted `Korean` which has very simple input mechanism
