@@ -2,7 +2,7 @@
 
 [Rust](https://www.rust-lang.org)는 누구나 효율적이고 신뢰할수있는 프로그램을 만들수 있는 언어잊나다.
 
-대부분의 kime 코드는 Rust로 작성되었기 때문에 더 안전핮니다
+대부분의 kime 코드는 Rust로 작성되었기 때문에 더 안전합니다
 
 ## Engine
 
