@@ -1,1 +1,1 @@
-Welcome to the kime wiki!
+[<img src="https://github.com/Riey/kime/raw/develop/docs/assets/kime-roundy-default-without-text-bluegrey.png" height="100">](https://github.com/Riey/kime)
