@@ -2,7 +2,9 @@ GTK의 묘한 동작들을 정리해봤습니다. 제가 잘못 구현했을수�
 
 # filter-keypress
 
-아무것도 안하고 그냥 FALSE를 반환할시엔 KEY_PRESS 이밴트가 2번 들어옵니다.
+아무것도 안하고 그냥 FALSE를 반환할시에 KEY_PRESS 이밴트가 2번 들어옵니다.
+
+![twice](https://imgur.com/a/MlP0J8h)
 
 # firefox
 
