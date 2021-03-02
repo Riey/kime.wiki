@@ -15,7 +15,7 @@ https://github.com/mozilla/gecko-dev/blob/master/widget/gtk/IMContextWrapper.cpp
 
 간단한 예제로 주소창에 한글 ㄱㄴ[ㄷ]를(ㄷ은 preedit 상태) 치고 엔터를 누르면 ㄱㄴㄷ가 검색되는게 아니라 그냥 preedit이 끝나고 주소창에 ㄱㄴㄷ만 남아있습니다
 
-해결 방법은 바로 FALSE를 반환하지 않고 state에 `1 << 25` 따위의 플래그를 넣은뒤에 gdk_event_put등으로 다시 이밴트 루프에 태워서 그 이밴트에 대해 FALSE를 다시 반환해야 합니다. 🤦‍
+해결 방법은 FALSE를 바로 반환하지 않고 state에 `1 << 25` 따위의 플래그를 넣은뒤에 gdk_event_put등으로 다시 이밴트 루프에 태워서 그 이밴트에 대해 FALSE를 다시 반환해야 합니다. 🤦‍
 
 
 # gedit
